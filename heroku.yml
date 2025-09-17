@@ -1,0 +1,7 @@
+build:
+  docker:
+    web: Dockerfile
+  config:
+    SPRING_PROFILES_ACTIVE: production
+run:
+  web: java --enable-preview -jar app.jar

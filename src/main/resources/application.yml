@@ -1,0 +1,35 @@
+spring:
+  application:
+    name: modern-java-concepts
+  threads:
+    virtual:
+      enabled: true
+
+server:
+  port: 8080
+  error:
+    include-message: always
+    include-binding-errors: always
+
+logging:
+  level:
+    root: INFO
+    com.interview.modernjava: DEBUG
+  pattern:
+    console: "%d{HH:mm:ss.SSS} [%thread] %-5level %logger{36} - %msg%n"
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info,metrics
+
+rate-limiting:
+  default:
+    capacity: 10
+    refill-tokens: 10
+    refill-period-seconds: 1
+  api:
+    capacity: 100
+    refill-tokens: 100
+    refill-period-seconds: 60

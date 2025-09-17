@@ -1,0 +1,15 @@
+target/
+!target/*.jar
+.git/
+.gitignore
+*.md
+.idea/
+*.iml
+.vscode/
+.settings/
+.project
+.classpath
+*.log
+.DS_Store
+node_modules/
+npm-debug.log
